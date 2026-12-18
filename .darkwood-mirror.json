@@ -1,7 +1,7 @@
 {
   "canonical_repository": "darkwood-com/darkwood",
   "canonical_path": "library/.github",
-  "canonical_revision": "2c51f00c05af71861c27f492d487d86888fa37cc",
+  "canonical_revision": "856f990cf1cc9d8314f5ded0f777ea7ac2607b54",
   "destination_repository": "darkwood-com/.github",
   "destination_branch": "main"
 }
