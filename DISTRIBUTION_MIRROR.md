@@ -3,4 +3,4 @@
 This repository is a read-only distribution mirror. Development, issues, and pull requests belong in the [canonical Darkwood monorepo](https://github.com/darkwood-com/darkwood/tree/main/library/.github).
 
 Canonical source: `library/.github`<br>
-Canonical revision: `ad2ef42b8958ba015f3d3dec2c03430ee97e649c`
+Canonical revision: `7066e75cdb51b14d4e413d4bbedf6d0ca8515a58`
